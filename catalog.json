@@ -3,7 +3,7 @@
   "store_name": "Ubuntu Store",
   "store_description": "Curated, gamepad-shell-tested game snaps for handheld devices running gamepad-shell.",
   "base_url": "https://raw.githubusercontent.com/kenvandine/gamepad-game-store/main",
-  "updated_at": "2026-11-30T19:58:20Z",
+  "updated_at": "2026-12-02T04:00:47Z",
   "games": [
     {
       "name": "antsy-alien-attack-pico",
@@ -145,8 +145,8 @@
       "removable": true,
       "builtin": false,
       "icon_url": "https://raw.githubusercontent.com/kenvandine/gamepad-game-store/main/assets/epic-games-launcher/icon.png",
-      "version": "0.121.0+g81137b1",
-      "published_at": "2026-11-24T21:42:16.772558+00:00",
+      "version": "0.123.0+gee1223b",
+      "published_at": "2026-12-01T00:19:07.413363+00:00",
       "install_command": "sudo snap install --channel=stable epic-games-launcher"
     },
     {
