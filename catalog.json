@@ -3,7 +3,7 @@
   "store_name": "Ubuntu Store",
   "store_description": "Curated, gamepad-shell-tested game snaps for handheld devices running gamepad-shell.",
   "base_url": "https://raw.githubusercontent.com/kenvandine/gamepad-game-store/main",
-  "updated_at": "2026-12-10T23:46:10Z",
+  "updated_at": "2026-12-12T00:12:19Z",
   "games": [
     {
       "name": "antsy-alien-attack-pico",
